@@ -11,6 +11,19 @@ Control the snake, eat the food that spawns on the screen to grow, try to get th
 
 ---
 
+## 🧩 Technical Highlights
+
+* Object-oriented C# design with separate game, snake, and screen components.
+* `LinkedList<Point>` for dynamic snake movement and growth.
+* `Queue<ConsoleKey>` for buffered keyboard input.
+* Real-time game loop with non-blocking input handling.
+* Collision detection for walls, obstacles, and the snake's body.
+* `char[,]` grid for representing and tracking the game board.
+* Console rendering using cursor positioning instead of redrawing the entire screen.
+* Difficulty system using a `GameLevel` enum to control game speed.
+
+---
+
 ## 🕹️ Controls
 
 Use the **Arrow Keys** (↑ → ↓ ←) to move the snake.
